@@ -232,7 +232,7 @@ return {
 
       -- Compare branches
       {
-        "<leader>gB",
+        "<leader>gv", -- not gB: gitsigns (toggle line blame) and LazyVim (git browse) both use it
         function()
           local branch = vim.fn.input("Compare with branch: ", "main")
           if branch ~= "" then

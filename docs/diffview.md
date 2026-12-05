@@ -45,7 +45,7 @@
 
 | Key | Action |
 |-----|--------|
-| `<leader>gB` | Compare with branch |
+| `<leader>gv` | Compare with branch |
 | `<leader>gC` | Compare with commit |
 
 ## Diff View Keymaps
@@ -154,7 +154,7 @@ j/k                 " Navigate files
 ### Compare with Branch
 
 ```vim
-<leader>gB          " Prompted for branch name
+<leader>gv          " Prompted for branch name
 main                " Enter branch name
                     " See all differences from main
 ```
