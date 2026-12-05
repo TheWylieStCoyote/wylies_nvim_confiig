@@ -36,6 +36,10 @@ return {
   -- clangd LSP configuration
   {
     "neovim/nvim-lspconfig",
+    init = function()
+      -- Dim code in inactive preprocessor branches but keep its syntax colours.
+      require("config.clangd_inactive").setup()
+    end,
     opts = {
       setup = {
         -- Point clangd at a compile_commands.json inside a hidden build directory.
