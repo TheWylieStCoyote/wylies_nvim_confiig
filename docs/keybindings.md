@@ -239,6 +239,8 @@ Project-wide find and replace (via LazyVim).
 | Key | Mode | Description |
 |-----|------|-------------|
 | `<leader>sr` | n, x | Search and replace (scoped to filetype) |
+| `<leader>sA` | n, x | Structural search and replace with ast-grep (scoped to filetype) |
+| `<localleader>e` | n (grug-far window) | Swap engine (ripgrep / ast-grep) |
 
 ---
 

@@ -67,6 +67,7 @@ This Neovim configuration includes comprehensive LSP, formatting, linting, and d
 | **Code Quality** |
 | Trouble | trouble.nvim | - | - | - | `<leader>xx` | [trouble.md](trouble.md) |
 | Grug-Far | grug-far.nvim | - | - | - | `<leader>sr` | (LazyVim built-in) |
+| ast-grep | grug-far.nvim + ast-grep | - | - | - | `<leader>sA` | [ast-grep.md](ast-grep.md) |
 | Todo Comments | todo-comments.nvim | - | - | - | `<leader>x/s` | [todo-comments.md](todo-comments.md) |
 | Refactoring | refactoring.nvim | - | - | - | `<leader>e` | [refactoring.md](refactoring.md) |
 | Node Actions | ts-node-action | - | - | - | `gn` | [ts-node-action.md](ts-node-action.md) |
